@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #0b1020; color: #f7f8fc; }
+main { max-width: 760px; margin: 0 auto; padding: 36px 20px; }
+.card { background: #151d33; border: 1px solid #2b3858; border-radius: 16px; padding: 22px; margin-top: 20px; }
+button { background: #6d5dfc; border: 0; border-radius: 9px; padding: 12px 18px; color: white; font-weight: 700; }
+input { display: block; margin: 16px 0; max-width: 100%; }
+small, .muted { color: #aab4ce; }
+a { color: #b7b0ff; }
